@@ -5,7 +5,7 @@
 I'm a software engineering student and full-stack developer from Bangladesh. I take products from idea to production: data model, backend, interface, and everything between. I run **NIVE Inc.**, a software company, and I'm building **Qunnix**, a digital ecosystem for students.
 
 [![Qunnix](https://img.shields.io/badge/Qunnix-qunnix.com-6366F1?style=flat-square&labelColor=0B0F19)](https://qunnix.com)
-[![GitHub](https://img.shields.io/badge/GitHub-sapnilsuad-6366F1?style=flat-square&labelColor=0B0F19&logo=github&logoColor=white)](https://github.com/sapnilsuad)
+[![GitHub](https://img.shields.io/badge/GitHub-sapnilsuad-6366F1?style=flat-square&labelColor=0B0F19)](https://github.com/sapnilsuad)
 
 <br/>
 
