@@ -5,14 +5,13 @@
 I'm a software engineering student and full-stack developer from Bangladesh. I take products from idea to production: data model, backend, interface, and everything between. I run **NIVE Inc.**, a software company, and I'm building **Qunnix**, a digital ecosystem for students.
 
 [![Qunnix](https://img.shields.io/badge/Qunnix-qunnix.com-6366F1?style=flat-square&labelColor=0B0F19)](https://qunnix.com)
-[![GitHub](https://img.shields.io/badge/GitHub-sapnilsuad-6366F1?style=flat-square&labelColor=0B0F19)](https://github.com/sapnilsuad)
+[![Portfolio](https://img.shields.io/badge/GitHub-sapnilsuad-6366F1?style=flat-square&labelColor=0B0F19)](https://sapnil.niveinc.com)
 
 <br/>
 
 ## Projects
 
 | | |
-|:--|:--|
 | **[Qunnix](https://qunnix.com)** | A student-focused digital ecosystem connecting students with opportunities, resources, and each other. |
 | **QFlow** | Class and organization management for student representatives: routines, tasks, and notices. Part of the Qunnix ecosystem. |
 | **Scanix** | A lightweight tool that converts images into PDF documents. |
