@@ -12,6 +12,7 @@ I'm a software engineering student and full-stack developer from Bangladesh. I t
 ## Projects
 
 | | |
+|:--|:--|
 | **[Qunnix](https://qunnix.com)** | A student-focused digital ecosystem connecting students with opportunities, resources, and each other. |
 | **QFlow** | Class and organization management for student representatives: routines, tasks, and notices. Part of the Qunnix ecosystem. |
 | **Scanix** | A lightweight tool that converts images into PDF documents. |
